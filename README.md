@@ -1,0 +1,2 @@
+# rudywms
+WMS domain 
